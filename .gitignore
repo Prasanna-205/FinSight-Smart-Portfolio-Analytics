@@ -1,0 +1,8 @@
+*.class
+.env
+.env.*
+*.log
+.vscode/
+*.csv
+config.properties
+lib/*.jar
